@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>奥术弹珠：深渊破晓 — 街机弹珠 × 肉鸽割草手游</title>
+  <meta name="description" content="《奥术弹珠：深渊破晓》将经典街机弹珠台物理碰撞与高燃肉鸽大波次割草融为一体。6 大炮台、9 种弹珠机关、30 章暗黑奇幻关卡，单机离线畅玩。" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://arcanepinball.piggydance.tech/zh/" />
+  <link rel="alternate" hreflang="en" href="https://arcanepinball.piggydance.tech/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://arcanepinball.piggydance.tech/zh/" />
+  <link rel="alternate" hreflang="x-default" href="https://arcanepinball.piggydance.tech/" />
+  <link rel="icon" href="https://arcanepinball.piggydance.tech/assets/icon-512.png" />
+  <link rel="apple-touch-icon" href="https://arcanepinball.piggydance.tech/assets/icon-512.png" />
+  <meta name="theme-color" content="#07080c" />
+  <meta property="og:site_name" content="Arcane Pinball: Abyss Breaker" />
+  <meta property="og:title" content="奥术弹珠：深渊破晓 — 街机弹珠 × 肉鸽割草手游" />
+  <meta property="og:description" content="《奥术弹珠：深渊破晓》将经典街机弹珠台物理碰撞与高燃肉鸽大波次割草融为一体。6 大炮台、9 种弹珠机关、30 章暗黑奇幻关卡，单机离线畅玩。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://arcanepinball.piggydance.tech/zh/" />
+  <meta property="og:image" content="https://arcanepinball.piggydance.tech/assets/og-cover.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="奥术弹珠：深渊破晓 — 街机弹珠 × 肉鸽割草手游" />
+  <meta name="twitter:description" content="《奥术弹珠：深渊破晓》将经典街机弹珠台物理碰撞与高燃肉鸽大波次割草融为一体。6 大炮台、9 种弹珠机关、30 章暗黑奇幻关卡，单机离线畅玩。" />
+  <meta name="twitter:image" content="https://arcanepinball.piggydance.tech/assets/og-cover.png" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "奥术弹珠：深渊破晓",
+  "applicationCategory": "GameApplication",
+  "operatingSystem": "Android 7.0+",
+  "inLanguage": "zh-CN",
+  "url": "https://arcanepinball.piggydance.tech/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.piggydance.arcanepinball",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.piggydance.arcanepinball",
+  "image": "https://arcanepinball.piggydance.tech/assets/icon-512.png",
+  "description": "《奥术弹珠：深渊破晓》将经典街机弹珠台物理碰撞与高燃肉鸽大波次割草融为一体。6 大炮台、9 种弹珠机关、30 章暗黑奇幻关卡，单机离线畅玩。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "PiggyDance",
+    "url": "https://piggydance.tech/",
+    "email": "narutow.cn@gmail.com"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "需要注册账号或全程联网吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不需要账号登录。您的关卡进度、炮台、弹珠机关与装备存档均保存在本机，支持离线单机游玩。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "如何删除本地游戏存档？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "所有游戏进度仅保存在 Android 应用私有存储中，卸载应用或清除应用数据即可彻底删除。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "在哪里调整广告隐私偏好？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可在游戏内「设置 → PiggyDance Studio → 广告隐私选项」（适用地区）调整，或在 Android 系统设置中重置/限制广告 ID。"
+      }
+    }
+  ]
+}
+  </script>
+  <style>
+:root {
+  --bg: #07080c;
+  --surface: #11131a;
+  --surface-2: #171a24;
+  --border: rgba(255, 255, 255, 0.10);
+  --border-strong: rgba(255, 255, 255, 0.22);
+  --text: #f5f5f7;
+  --muted: #9a9ea8;
+  --accent: #facc15;
+  --accent-ink: #0b0d14;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans", "Noto Sans CJK SC", sans-serif;
+  background: radial-gradient(ellipse at top center, #241842 0%, var(--bg) 56%);
+  color: var(--text);
+  line-height: 1.68;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+.wrap { max-width: 960px; margin: 0 auto; padding: 24px 20px 80px; }
+nav.top {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+  gap: 14px; padding-bottom: 18px; border-bottom: 1px solid var(--border); margin-bottom: 44px;
+}
+.brand {
+  display: inline-flex; align-items: center; gap: 11px; text-decoration: none;
+  font-weight: 700; font-size: 1.05rem; letter-spacing: -0.02em;
+}
+.brand img { width: 32px; height: 32px; border-radius: 8px; }
+.nav-right { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.nav-right a {
+  text-decoration: none; font-size: 0.84rem; padding: 6px 12px; border-radius: 999px;
+  background: var(--surface); border: 1px solid var(--border); color: var(--muted);
+  transition: border-color .15s, color .15s;
+}
+.nav-right a:hover { border-color: var(--border-strong); color: var(--text); }
+.nav-right a.active { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 700; }
+.hero {
+  display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 36px; align-items: center;
+  padding: 12px 0 42px;
+}
+@media (max-width: 760px) {
+  .hero { grid-template-columns: 1fr; text-align: center; }
+  .hero-actions { justify-content: center; }
+  .hero-visual { margin: 0 auto; }
+}
+.eyebrow {
+  display: inline-block; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.04em;
+  color: var(--accent); background: var(--surface-2); border: 1px solid var(--border);
+  padding: 5px 13px; border-radius: 999px; margin-bottom: 18px;
+}
+h1 {
+  font-size: clamp(2rem, 4.6vw, 3.05rem); line-height: 1.13; letter-spacing: -0.03em;
+  margin: 0 0 18px; font-weight: 700;
+}
+.lead { color: var(--muted); font-size: 1.04rem; margin: 0 0 28px; max-width: 560px; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.cta {
+  display: inline-flex; align-items: center; gap: 8px; text-decoration: none;
+  background: var(--accent); color: var(--accent-ink); font-weight: 700; font-size: 0.96rem;
+  padding: 13px 24px; border-radius: 999px; transition: transform .15s, opacity .15s;
+}
+.cta:hover { transform: translateY(-1px); opacity: 0.94; }
+.cta-secondary {
+  display: inline-flex; align-items: center; text-decoration: none;
+  background: var(--surface); color: var(--text); border: 1px solid var(--border);
+  font-weight: 600; font-size: 0.92rem; padding: 12px 20px; border-radius: 999px;
+}
+.cta-secondary:hover { border-color: var(--border-strong); }
+.hero-visual {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 28px;
+  padding: 32px 24px; max-width: 320px; width: 100%;
+}
+.hero-visual img.app-icon {
+  width: 132px; height: 132px; border-radius: 30px; box-shadow: 0 18px 40px rgba(0,0,0,0.45);
+}
+.hero-visual .badge-caption {
+  margin-top: 18px; font-size: 0.85rem; color: var(--muted); text-align: center;
+}
+.section { margin-top: 56px; }
+.section h2 { font-size: 1.5rem; letter-spacing: -0.02em; margin: 0 0 20px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 22px;
+}
+.card h3 { margin: 0 0 8px; font-size: 1.06rem; }
+.card p { margin: 0; color: var(--muted); font-size: 0.92rem; }
+.shots {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px;
+}
+.shots img {
+  width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--border); display: block;
+}
+details {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+  padding: 16px 20px; margin-bottom: 12px;
+}
+summary { cursor: pointer; font-weight: 600; font-size: 0.98rem; }
+details p { margin: 12px 0 0; color: var(--muted); font-size: 0.93rem; }
+footer {
+  margin-top: 72px; padding-top: 22px; border-top: 1px solid var(--border);
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+  gap: 14px; color: var(--muted); font-size: 0.86rem;
+}
+footer a { color: var(--muted); text-decoration: none; margin-left: 16px; }
+footer a:hover { color: var(--text); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="top" aria-label="Primary">
+      <a class="brand" href="https://arcanepinball.piggydance.tech/zh/">
+        <img src="https://arcanepinball.piggydance.tech/assets/icon-512.png" alt="Arcane Pinball: Abyss Breaker icon" width="32" height="32" />
+        <span>奥术弹珠</span>
+      </a>
+      <div class="nav-right">
+        <a href="https://arcanepinball.piggydance.tech/" hreflang="en">EN</a>
+        <a href="https://arcanepinball.piggydance.tech/zh/" class="active" hreflang="zh-Hans">简体中文</a>
+        <a href="https://arcanepinball.piggydance.tech/privacy.html">隐私政策</a>
+        <a href="https://arcanepinball.piggydance.tech/terms.html">用户协议</a>
+      </div>
+    </nav>
+
+    <main>
+      <section class="hero">
+        <div>
+          <div class="eyebrow">Android 街机弹珠 × 肉鸽割草</div>
+          <h1>街机弹珠物理碰撞，高燃肉鸽大波次清屏。</h1>
+          <p class="lead">瞄准移动裂变门倍增弹珠弹幕，操控左右机械挡板打出完美抽击并弹反敌人火球，自由改装 9 大弹珠机关与 6 种红武超进化，征服 6 大世界 30 章史诗征程。</p>
+          <div class="hero-actions">
+            <a class="cta" href="https://play.google.com/store/apps/details?id=com.piggydance.arcanepinball" target="_blank" rel="noopener">前往 Google Play 获取</a>
+            <a class="cta-secondary" href="#features">了解玩法亮点</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img class="app-icon" src="https://arcanepinball.piggydance.tech/assets/icon-512.png" alt="奥术弹珠：深渊破晓" width="132" height="132" />
+          <div class="badge-caption">无需注册登录 · 单机离线畅玩</div>
+        </div>
+      </section>
+
+      <section class="section" id="features">
+        <h2>核心玩法亮点</h2>
+        <div class="grid">
+        <div class="card"><h3>主动机械挡板与火球弹反</h3><p>把控时机触发左右挡板「完美抽击」打出高额增伤，直接将敌方火球弹反成金色陨石反杀怪群。</p></div>
+        <div class="card"><h3>自由改装专属弹珠台</h3><p>收集养成 9 大战术机关，覆盖中场核心、侧翼战术与底防保底槽位，支持 3 套配装方案一键切换。</p></div>
+        <div class="card"><h3>6 大炮台 × 26 种肉鸽构筑</h3><p>解锁 6 把特色神器炮台，局内三选一构筑 20 种词条并合成 6 种红色超武进化。</p></div>
+        <div class="card"><h3>6 大世界与无尽深渊挑战</h3><p>挑战黑曜熔炉至星界圣殿 30 章关卡、多阶段世界领主、每日副本与无尽深渊周赛。</p></div>
+        </div>
+      </section>
+      <section class="section" id="preview">
+        <h2>实机画面预览</h2>
+        <div class="shots">
+          <img src="https://arcanepinball.piggydance.tech/assets/shots/01-big-wave-horde.png" alt="Arcane Pinball Big Wave Horde gameplay" loading="lazy" />
+          <img src="https://arcanepinball.piggydance.tech/assets/shots/02-roguelike-relics.png" alt="Arcane Pinball Roguelike Relic upgrades" loading="lazy" />
+          <img src="https://arcanepinball.piggydance.tech/assets/shots/03-campaign-bosses.png" alt="Arcane Pinball World Boss campaign" loading="lazy" />
+        </div>
+      </section>
+
+      <section class="section" id="faq">
+        <h2>常见问题</h2>
+        <details><summary>需要注册账号或全程联网吗？</summary><p>不需要账号登录。您的关卡进度、炮台、弹珠机关与装备存档均保存在本机，支持离线单机游玩。</p></details>
+        <details><summary>如何删除本地游戏存档？</summary><p>所有游戏进度仅保存在 Android 应用私有存储中，卸载应用或清除应用数据即可彻底删除。</p></details>
+        <details><summary>在哪里调整广告隐私偏好？</summary><p>可在游戏内「设置 → PiggyDance Studio → 广告隐私选项」（适用地区）调整，或在 Android 系统设置中重置/限制广告 ID。</p></details>
+      </section>
+    </main>
+
+    <footer>
+      <span>© 2026 <a href="https://piggydance.tech/" style="margin-left:0;">PiggyDance</a> · 奥术弹珠：深渊破晓</span>
+      <div>
+        <a href="https://piggydance.tech/">PiggyDance Studio</a>
+        <a href="https://arcanepinball.piggydance.tech/privacy.html">隐私政策</a>
+        <a href="https://arcanepinball.piggydance.tech/terms.html">用户协议</a>
+        <a href="mailto:narutow.cn@gmail.com">联系支持</a>
+      </div>
+    </footer>
+  </div>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "fbc12a2e382248e2984c9badc2bf4977"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
